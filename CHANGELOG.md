@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 
 ### Bug Fixes
 
+- **deps**: Patch convex, react-router, and transitive security alerts (#4)
 - **deps**: Clear Dependabot and OSV security alerts (#3)
 - **deps**: Patch undici security alerts
 - Use pnpm v11 allowBuilds in pnpm-workspace.yaml
@@ -252,6 +253,7 @@ X-Lovable-Edit-ID: edt-fe2603e6-b627-4895-8ebb-c430ca5b418c
 
 ### Documentation
 
+- Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
 - Update changelog [skip ci]
